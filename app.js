@@ -84,7 +84,7 @@ app.use('/VenueTypes',VenueTypes)
 const types = require('./routes/23types.route')
 app.use('/Types',types)
 
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 4500;
 
 sequelize.sync().then(() => {
   app.listen(PORT, () => {
